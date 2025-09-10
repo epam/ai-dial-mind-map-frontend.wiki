@@ -122,7 +122,6 @@ DIAL_API_HOST=https://dial-api.example.com       # AI DIAL API host
 DIAL_CHAT_HOST=https://dial-chat.example.com     # AI DIAL chat host
 
 MINDMAP_IFRAME_TITLE="Mind map"                  # Must match `dial:applicationTypeDisplayName` in the DIAL app schema
-THEMES_CONFIG                                    # JSON configuration for chat customization
 AUTH_UI_MODE=popup                               # Controls the authentication UI mode: popup, tab, or sameWindow (defaults to popup)
 ```
 
