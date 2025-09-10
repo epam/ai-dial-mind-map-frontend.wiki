@@ -1,1 +1,1 @@
-Welcome to the dial-mind-map-frontend wiki!
+Welcome to the Mind Map Studio wiki!
