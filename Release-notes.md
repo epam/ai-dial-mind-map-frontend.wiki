@@ -1,3 +1,22 @@
+# 0.3.0
+
+### Versions:
+**mind-map-backend:** 0.12.2  
+**mind-map-frontend:** 0.9.5
+
+### Change log
+
+- Lite Generation Mode
+- .txt format support
+- Multi-line input support
+- Migration to Dial Core Routes flow
+- Chat context
+- Minor bug fixes and enhancements
+
+### Configuration changes
+
+
+
 # 0.2.0
 
 ### Versions:
