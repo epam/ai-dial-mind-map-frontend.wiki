@@ -6,7 +6,7 @@
 
 ### Change log
 
-- Lite Generation Mode
+- Lite generation mode
 - .txt format support
 - Multi-line input support
 - Migration to Dial Core Routes flow
