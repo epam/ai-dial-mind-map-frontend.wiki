@@ -3,7 +3,6 @@ Need to add `dial:applicationTypeBucketCopy` and `dial:applicationTypeRoutes` to
 ```json
 {
     "dial:applicationTypeDisplayName": "Mind map",
-    ...
 
     ↓↓↓ New parameters ↓↓↓
 
