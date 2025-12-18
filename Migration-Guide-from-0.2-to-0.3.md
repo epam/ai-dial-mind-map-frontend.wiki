@@ -1,4 +1,4 @@
-Need to add `dial:applicationTypeBucketCopy` and `dial:applicationTypeRoutes` to the `applicationTypeSchemas` section of the **DIAL Core config**: (`http://mind-map-backend.io` must be changed to the actual backend url)
+Need to add `dial:applicationTypeBucketCopy` and `dial:applicationTypeRoutes` to the `applicationTypeSchemas` section of the **DIAL Core config**: (`http://mind-map-backend.io` **must be changed** to the actual backend url)
 
 ```json
 {
