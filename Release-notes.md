@@ -15,7 +15,7 @@
 
 ### Configuration changes
 
-The migration guide can be found [here](https://github.com/epam/dial-mind-map-frontend/wiki/Migration-Guide-from-0.2-to-0.3).
+The migration guide [here](https://github.com/epam/dial-mind-map-frontend/wiki/Migration-Guide-from-0.2-to-0.3).
 
 # 0.2.0
 
