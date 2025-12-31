@@ -1,5 +1,5 @@
-1. Upgrade **Mind Map Frontend** to `mind-map-frontend:0.9.5`
-2. Upgrade **Mind Map Backend** to `mind-map-backend:0.12.2`
+1. Upgrade **Mind Map Frontend** to `mind-map-frontend:0.9.7`
+2. Upgrade **Mind Map Backend** to `mind-map-backend:0.12.3`
 3. Add `dial:applicationTypeBucketCopy` and `dial:applicationTypeRoutes` to the `applicationTypeSchemas` section of the **DIAL Core config**: (`http://mind-map-backend.io` **must be changed** to the actual backend url)
 
 ```json
