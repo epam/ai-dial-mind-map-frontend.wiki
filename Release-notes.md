@@ -1,8 +1,8 @@
 # 0.3.0
 
 ### Versions:
-**mind-map-backend:** 0.12.2  
-**mind-map-frontend:** 0.9.5
+**mind-map-backend:** 0.12.6  
+**mind-map-frontend:** 0.9.8
 
 ### Change log
 
@@ -11,7 +11,9 @@
 - Multi-line input support
 - Migration to Dial Core Routes flow
 - Chat context
-- Minor bug fixes and enhancements
+- Like/dislike in the chat
+- Citations quality improvement
+- Minor bug fixes, enhancements and security fixes
 
 ### Configuration changes
 
