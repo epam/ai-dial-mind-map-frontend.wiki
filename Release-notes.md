@@ -1,8 +1,8 @@
 # 0.3.0
 
 ### Versions:
-**mind-map-backend:** 0.12.6  
-**mind-map-frontend:** 0.9.8
+**mind-map-backend:** 0.12.10  
+**mind-map-frontend:** 0.9.9
 
 ### Change log
 
