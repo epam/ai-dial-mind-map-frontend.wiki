@@ -194,8 +194,6 @@ AUTH_UI_MODE=popup                               # Controls the authentication U
 
 ## 5. Backend configuration
 
-The latest stable is `registry-dev.deltixhub.com/ai/dial/application/mind-map-backend:0.11.6`.
-
 | Variable                    | Default | Description                                                                                                                               |
 | --------------------------- | :------: | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | `DIAL_URL`           | Required to set | URL of the core DIAL server                                                       |
