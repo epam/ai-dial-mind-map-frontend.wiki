@@ -2,8 +2,7 @@
 
 
 
-A quick set of steps to deploy Mind Map Studio. The latest stable is `registry-dev.deltixhub.com/ai/dial/application/mind-map-frontend:0.8.13`.
-
+A quick set of steps to deploy Mind Map Studio
 ---
 
 ## 1. Configure Auth Provider
